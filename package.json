@@ -80,7 +80,7 @@
     "prettier-plugin-organize-imports": "^4.3.0",
     "prettier-plugin-sh": "^0.20.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "sass": "^1.105.2",
+    "sass": "^2.0.0",
     "typescript": "^5.9.3",
     "v8-to-istanbul": "^9.3.0",
     "vitest": "^5.0.5",
